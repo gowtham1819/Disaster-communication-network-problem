@@ -1,0 +1,2 @@
+# No external python libraries required
+# Tkinter and JSON are built into python
