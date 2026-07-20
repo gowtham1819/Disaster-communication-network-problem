@@ -43,3 +43,6 @@ The Tkinter GUI application will open.
 ## Project Status
 
 Prototype completed successfully.
+## Project Demo
+
+![Disaster Communication Network](project-demo.png)
