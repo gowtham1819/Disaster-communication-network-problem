@@ -29,7 +29,16 @@ This project is designed to help users create and store emergency SOS messages d
 4. Enter an emergency message.
 5. Click *SEND SOS*.
 6. The SOS message is stored as an offline message.
-7. Saved messages can be viewed using *VIEW OFFLINE SOS MESSAGES*.
+7. ## How to Run
+
+1. Install Python 3.x.
+2. Open the project folder.
+3. Run the following command:
+
+python main.py
+
+The Tkinter GUI application will open.
+8. Saved messages can be viewed using *VIEW OFFLINE SOS MESSAGES*.
 
 ## Project Status
 
