@@ -46,3 +46,6 @@ Prototype completed successfully.
 ## Project Demo
 
 ![Disaster Communication Network](project-demo.png)
+## Project Demo
+
+![Project Demo](WhatsApp%20Image%202026-07-20%20at%2010.57.19%20AM.jpeg)
