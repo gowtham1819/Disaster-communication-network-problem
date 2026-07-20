@@ -1,45 +1,36 @@
-# 🚨 Disaster Communication Network
+# Disaster Communication Network
 
-## 📌 Project Overview
+An Offline Emergency Communication Prototype developed using Python and Tkinter.
 
-A Python-based disaster communication prototype designed to support emergency communication during floods, cyclones, earthquakes, and landslides.
+## Project Description
 
-## 🚨 Problem Statement
+This project is designed to help users create and store emergency SOS messages during disaster situations, even when internet connectivity is unavailable.
 
-During disasters, mobile towers and internet services may fail. This makes it difficult for people to send SOS messages, contact family members, and share their location with rescue teams.
+## Features
 
-## 💡 Proposed Solution
+- User name input
+- Last known location input
+- Disaster type selection
+- Emergency message creation
+- Offline SOS message storage
+- View saved offline SOS messages
+- Pending offline status tracking
 
-The Disaster Communication Network is designed to support emergency communication using offline message storage and future device-to-device communication.
-
-## ✨ Features
-
-- 🚨 One-tap SOS emergency message
-- 📍 Last known location storage
-- 🌊 Disaster type selection
-- 💾 Offline SOS message storage
-- 📋 View pending emergency messages
-- 🔄 Future support for Bluetooth Mesh communication
-
-## 🛠️ Technologies Used
+## Technology Used
 
 - Python
 - Tkinter
-- JSON
-- File Handling
 
-## 🎯 Objective
+## How It Works
 
-To improve emergency communication when mobile networks and internet services are unavailable.
+1. Enter the user's name.
+2. Enter the last known location.
+3. Select the disaster type.
+4. Enter an emergency message.
+5. Click *SEND SOS*.
+6. The SOS message is stored as an offline message.
+7. Saved messages can be viewed using *VIEW OFFLINE SOS MESSAGES*.
 
-## 🔮 Future Scope
+## Project Status
 
-- Bluetooth Mesh communication
-- Nearby device-to-device message relay
-- GPS location sharing
-- Android mobile application
-- Automatic message synchronization when network is restored
-
-## 👨‍💻 Project Type
-
-Mini Project – Artificial Intelligence and Data Science
+Prototype completed successfully.
